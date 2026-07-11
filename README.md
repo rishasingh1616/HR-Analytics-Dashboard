@@ -132,17 +132,16 @@ HR_Analytics_Dashboard/
 ## 📷 Dashboard Preview
 
 ### 🏠 HR Overview
-*(Add Screenshot Here)*
+![HR Overview](screenshots/overview.png)
 
 ### 📉 Attrition Analysis
-*(Add Screenshot Here)*
+![Attrition Analysis](screenshots/attrition.png)
 
 ### 👥 Employee Demographics
-*(Add Screenshot Here)*
+![Employee Demographics](screenshots/demographics.png)
 
 ### ⭐ Satisfaction & Performance
-*(Add Screenshot Here)*
-
+![Satisfaction & Performance](screenshots/performance.png)
 ---
 
 ## 🚀 Skills Demonstrated
